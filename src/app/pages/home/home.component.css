@@ -1,0 +1,6 @@
+.webinar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 2fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}

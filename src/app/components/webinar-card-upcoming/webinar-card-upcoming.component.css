@@ -1,0 +1,110 @@
+.upcoming-webinar-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+  .thumbnail img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #eee;
+  }
+
+  .content {
+    padding: 12px;
+
+    .credits {
+      font-size: 12px;
+      font-weight: 600;
+      color: #e53935;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .title {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 8px 0;
+    }
+
+    .org {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: #555;
+
+      .org-logo {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    .live-info {
+      margin-top: 6px;
+      font-size: 12px;
+      color: #007bff;
+
+      .label {
+        font-weight: 600;
+      }
+
+      .date {
+        margin-left: 4px;
+      }
+    }
+
+    .expiry-info {
+      font-size: 12px;
+      color: #ff9800;
+      margin-top: 6px;
+    }
+
+    .notify-btn {
+      margin-left: 94px;
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+  }
+}
+
+.highlights {
+    margin-top: 10px;
+      background: #86bcea40;
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 12px;
+      margin-bottom: 10px;
+
+      .label {
+        font-size: 11px;
+        color: #6b7280;
+        display: block;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+    }
+
+      .keyHighlights {
+      background: #ea868f2e;
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 12px;
+      margin-bottom: 10px;
+
+      .label {
+        font-size: 11px;
+        color: #6b7280;
+        display: block;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+    }

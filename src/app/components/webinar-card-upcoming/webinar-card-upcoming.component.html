@@ -1,0 +1,32 @@
+<div class="upcoming-webinar-card">
+  <div class="thumbnail">
+    <img [src]="webinar.thumbnail" alt="Webinar thumbnail">
+  </div>
+
+  <div class="content">
+    <div class="credits">
+      <img src="assets/icons/star.png" alt="Credits icon" width="14" height="14">
+      {{ webinar.credits }}
+    </div>
+
+    <h3 class="title" [title]="webinar.title">
+      {{ webinar.title }}
+    </h3>
+
+    <div class="org">
+      <img [src]="webinar.orgLogo" alt="Organization logo" class="org-logo">
+      <span>{{ webinar.organization }}</span>
+    </div>
+
+    <div class="keyHighlights">
+      <span class="label">KEY HIGHLIGHTS</span>
+      <p>{{ webinar.keyHighlights }}</p>
+    </div>
+
+    <div class="highlights">
+      <span class="label">Goes live on:</span>
+      <span class="date">{{ webinar.goesLiveOn }}</span>
+      <button class="notify-btn"><i class="far fa-bell me-1"></i>Notify me</button>
+    </div>    
+  </div>
+</div>

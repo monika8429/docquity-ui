@@ -1,0 +1,51 @@
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/">
+      <img src="assets/icons/icon.png" alt="Docquity" height="30">
+    </a>
+
+    <form class="search-form d-none d-md-flex ms-3">
+      <input type="text" class="form-control" placeholder="Search in docquity">
+    </form>
+
+    <ul class="navbar-nav ms-auto align-items-center">
+      <li class="nav-item" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        <a routerLink="/home" class="nav-link d-flex align-items-center">
+          <i class="fas fa-home me-1"></i> Home
+        </a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/webinar" routerLinkActive="active" class="nav-link d-flex align-items-center">
+          <i class="fas fa-video me-1"></i> Webinar
+        </a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/calendar" routerLinkActive="active" class="nav-link d-flex align-items-center">
+          <i class="far fa-calendar-alt me-1"></i> Calendar
+        </a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="/notifications" routerLinkActive="active" class="nav-link d-flex align-items-center">
+          <i class="far fa-bell me-1"></i> Notifications
+        </a>
+      </li>
+      <li class="nav-item">
+        <button class="btn btn-dark rounded-pill px-3 d-flex align-items-center">
+          <i class="fas fa-plus me-1"></i> Post
+        </button>
+      </li>
+
+       <li class="nav-item dropdown ms-3">
+          <a class="nav-link dropdown-toggle d-flex align-items-center" routerLink="/" role="button" data-bs-toggle="dropdown">
+            <img src="assets/icons/profile.png" alt="Profile" class="rounded-circle" width="32" height="32">
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" routerLink="/">Login</a></li>
+            <li><a class="dropdown-item" routerLink="/">Register</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" routerLink="/">Logout</a></li>
+          </ul>
+        </li>
+    </ul>
+  </div>
+</nav>

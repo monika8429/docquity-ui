@@ -1,0 +1,13 @@
+<div class="page-content pt-5 mt-5 container">
+
+  <app-section-title title="Live webinars"></app-section-title>
+  <div class="webinar-grid">
+    <app-webinar-card *ngFor="let w of webinars" [webinar]="w"></app-webinar-card>
+  </div>
+
+  <app-section-title title="Upcoming webinars"></app-section-title>
+    <div class="webinar-grid">
+    <app-webinar-card-upcoming *ngFor="let w of upcomingWebinars" [webinar]="w"></app-webinar-card-upcoming>
+    </div>
+
+</div>

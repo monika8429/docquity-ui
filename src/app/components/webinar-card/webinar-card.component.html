@@ -1,0 +1,36 @@
+<div class="webinar-card">
+  <div class="thumbnail">
+    <img [src]="webinar.thumbnail" alt="Webinar thumbnail">
+    <div class="live-badge" *ngIf="webinar.isLive">
+       Live
+    </div>
+    <div class="audience" *ngIf="webinar.audienceCount">
+       {{ webinar.audienceCount }}+
+    </div>
+    <div class="duration">
+      {{ webinar.duration }}
+    </div>
+  </div>
+
+  <div class="content">
+    <div [ngClass]="{ 'expiring': webinar.isExpiring }" class="credits">
+      <img src="assets/icons/star.png"> &nbsp;{{ webinar.credits }}
+    </div>
+
+    <h3 class="title" [title]="webinar.title">
+      {{ webinar.title }}
+    </h3>
+
+    <div class="org">
+      <img [src]="webinar.orgLogo" alt="org" class="org-logo">
+      <span>{{ webinar.organization }}</span>
+    </div>
+
+    <div class="highlights">
+      <span class="label">KEY HIGHLIGHTS</span>
+      <p>{{ webinar.keyHighlights }}</p>
+    </div>
+
+    <button class="watch-btn">Watch now</button>
+  </div>
+</div>
